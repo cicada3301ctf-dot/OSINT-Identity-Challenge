@@ -1,0 +1,27 @@
+=== GITHUB PROFILE SCRAPE ===
+
+Username:     ChaiMaggi-404
+Display name: "maggi > sleep > grades"
+
+Bio:
+  "Trying to learn networking, OSINT, and a bit of CTF stuff.
+   pls don't judge my spaghetti code."
+
+Pinned repos:
+  - osint-playground
+    description: "notes + scripts from OSINT practice, all public sources only"
+  - dsa-lab-solutions
+    description: "ignore this pls"
+  - campus-map-scraper
+    description: "script to pull data from our CAMPUS website"
+
+Recent commit messages (last 5):
+  - "add basic_osint_notes.md"
+  - "update OSINT cheatsheet"
+  - "rename folder to osint_labs"
+  - "fix bug in campus_map parser"
+  - "todo: more advanced osint tools later"
+
+Gists:
+  - "random_notes.md":
+      "...everyone underestimates how powerful simple **OSINT** is."

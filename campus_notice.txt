@@ -1,0 +1,21 @@
+=== CAMPUS NOTICE BOARD SNAPSHOT ===
+
+Circular No: 27/ACADEMIC/2025
+
+Sub: CTF & Cybersecurity Club Activities – Reg.
+
+All students are hereby informed that the Cybersecurity & CTF Club
+activities for the academic year 2024–2025 will include:
+
+- Introduction to OSINT & basic investigation methods
+- On-campus CTF with separate OSINT track
+- Special recognition to the "OSINT Topper 2025"
+
+Students from CSE / IT / allied branches are encouraged to participate.
+
+Date: 05-08-2024
+By Order:
+  Faculty Coordinator,
+  CTF & Cybersecurity Club
+
+(Highlight: "OSINT Topper 2025")

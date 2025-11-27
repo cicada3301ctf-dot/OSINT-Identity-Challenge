@@ -1,0 +1,22 @@
+=== INSTAGRAM PROFILE DUMP ===
+
+handle: @ChaiMaggi_404
+name: "just another engg kid 🥲"
+bio:
+  B.Tech 2nd year • CSE
+  campus life >>> sleep
+  #CAMPUSvibes #examPressure #hostelLife
+
+posts:
+  [2025-01-12] caption: "Another all-nighter in the lab 😵‍💫"
+  [2025-02-03] caption: "Maggi + chai + 3am lab = life"
+  [2025-03-15] caption: "new obsession: trying OSINT challenges 👀"
+  [2025-03-30] caption: "seniors said 'college is about CAMPUS memories, not marks' lol"
+
+stories_highlights:
+  - "CAMPUS tour"
+  - "lab nights"
+  - "fests & hackathons"
+
+notes:
+  Repeats the word "CAMPUS" unusually often compared to other words…
